@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMEs Growth Hive</title>
+<meta name="description" content="SMEs Growth Hive helps small businesses in Nigeria start strong and scale: business education, mentorship, incubation and a community of builders. Convener of Founders Connect.">
+<meta property="og:title" content="SMEs Growth Hive | Building Businesses for Impact">
+<meta property="og:description" content="Education, mentorship, incubation and community for founders. Home of Founders Connect, Calabar.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="fc-keynote.jpg">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, warm, community-first; a builder's club, not a corporate
+   IDEA: the event wall poster: big condensed type, real photos, red bands
+   PICTURE: Founders Connect photography, full bleed, the room itself
+   COLOUR and TYPE: deep red from the logo, white, near-black; Poppins caps + Inter
+   LAYOUT: full-bleed hero, alternating white and red bands, projects grid, gallery */
+:root,:root[data-theme]{color-scheme:light;--bg:#ffffff;--ink:#151211;--mute:#5d5552;--red:#8e1a13;--red-d:#5e0f0b;--soft:#f6eeec;--line:#ece3e0;--accent:#8e1a13;--blush:#f6eeec}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background-color:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serve b{font-family:Poppins,system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.3px;text-transform:uppercase}
+h2{font-size:clamp(28px,3.8vw,44px)}h3{font-size:19px;letter-spacing:0}
+p{margin:0 0 1em}a{color:inherit}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.btn.red{background:var(--red);color:#fff}.btn.white{background:#fff;color:#8e1a13}.btn.ghost{border-color:currentColor}
+.lede{font-size:18px;color:var(--mute);max-width:62ch}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo img{height:44px;display:block}
+.links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.links a{text-decoration:none;font-weight:500;padding:10px 12px;border-radius:8px;font-size:15px}
+.links a:hover{background:var(--soft);color:var(--red)}
+@media(max-width:860px){.links{display:none}.nav .btn{margin-left:auto}}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="SMEs Growth Hive home"><img src="logo.png" alt="SMEs Growth Hive"></a>
+  <nav class="links" aria-label="Main">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#founders-connect">Founders Connect</a><a href="#programmes">Programmes</a><a href="#team">Team</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn red" href="https://chat.whatsapp.com/D5CUvWJudz62xxd3T7aJOP?s=cl&p=a&ilr=1">Join the Hive</a>
+</div></header>
+
+<style>
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:#1a0c0a}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,8,6,.15) 20%,rgba(60,10,7,.92) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(38px,6.2vw,80px);max-width:14ch}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:56ch;color:#f6e9e6;margin:18px 0 28px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn.ghost{color:#fff}
+.tag{display:inline-block;font-weight:600;font-size:14px;background:rgba(255,255,255,.14);padding:6px 14px;border-radius:999px;margin-bottom:18px}
+</style>
+<section class="hero band" id="top">
+  <img src="fc-full-house.jpg" alt="A packed room of founders at Founders Connect 2026 in Calabar">
+  <div class="wrap">
+    <a class="tag" href="#projects" style="color:#fff;text-decoration:none">Live webinar, Sat 5 Dec: Bridging the Gap →</a>
+    <h1>Building Businesses for Impact.</h1>
+    <p>SMEs Growth Hive helps aspiring, early-stage and growing founders start strong and scale. Business education, mentorship, incubation and a community that shows up.</p>
+    <div class="ctas">
+      <a class="btn white" href="https://chat.whatsapp.com/D5CUvWJudz62xxd3T7aJOP?s=cl&p=a&ilr=1">Join the Hive</a>
+      <a class="btn ghost" href="https://calendly.com/smesgrowthhive/1-on-1-business-consult">Book a 1-on-1 consult</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.stats{background:transparent;color:var(--ink);border-bottom:1px solid var(--line);padding:clamp(28px,4vw,44px) max(5vw,16px)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.stat b{color:var(--red);display:block;font:800 clamp(38px,5vw,60px)/1 Poppins,sans-serif}
+.stat span{font-size:15px;color:var(--mute)}
+@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="stats" aria-label="Impact in numbers"><div class="wrap">
+  <div class="stat"><b>35</b><span>Businesses impacted through our programmes</span></div>
+  <div class="stat"><b>124+</b><span>Founders at Founders Connect 2026</span></div>
+  <div class="stat"><b>12</b><span>Partner organisations</span></div>
+  <div class="stat"><b>2026</b><span>Founded in March, built in public since</span></div>
+</div></section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.about figure{margin:0;position:relative}
+.about figure img{width:100%;border-radius:18px;display:block;aspect-ratio:4/5;object-fit:cover}
+.about figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+blockquote{margin:24px 0;padding-left:20px;border-left:4px solid var(--red);font-size:19px;font-weight:500}
+blockquote cite{display:block;font-style:normal;font-size:15px;color:var(--mute);margin-top:8px;font-weight:400}
+@media(max-width:800px){.about .wrap{grid-template-columns:minmax(0,1fr)}.about figure img{aspect-ratio:4/3}}
+</style>
+<section class="band about" id="about"><div class="wrap">
+  <div>
+    <h2>It started at a picnic.</h2>
+    <blockquote>On 14 March, right after our Let's Talk Business Picnic, I made up my mind to build an organisation that helps small businesses scale.<cite>Chioma Emmanuel, Founder</cite></blockquote>
+    <p class="lede">Eight months later we had run online launch clinics, a four-week mentorship cohort and Founders Connect, the biggest gathering of founders we've hosted. The goal hasn't changed: nobody should have to build alone.</p>
+    <a class="btn red" href="#projects">See what we've built</a>
+  </div>
+  <figure><img src="fc-founders-wall.jpg" alt="Chioma Emmanuel, Founder of SMEs Growth Hive, at the Founders' Wall" loading="lazy"><figcaption>Chioma Emmanuel at the Founders' Wall, Founders Connect 2026</figcaption></figure>
+</div></section>
+
+<style>
+.what{background:transparent;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pillars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:36px}
+.pillar{background:#fff;border-radius:16px;padding:22px;border:1px solid var(--line)}
+.pillar svg{width:34px;height:34px;color:var(--red);margin-bottom:14px}
+.pillar h3{font-size:21px;margin-bottom:8px}.pillar p{font-size:15px;color:var(--mute);margin:0}
+.serve{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px}
+.serve div{border-top:3px solid var(--red);padding-top:14px}
+.serve b{display:block;font-size:17px;margin-bottom:6px;letter-spacing:.3px}.serve span{color:var(--mute);font-size:15px}
+@media(max-width:1000px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pillars,.serve{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band what" id="what"><div class="wrap">
+  <h2>What we do</h2>
+  <div class="pillars" id="pillars"></div>
+  <div class="serve">
+    <div><b>Aspiring founders</b><span>You have the idea. We help you test it, shape it and launch without guesswork.</span></div>
+    <div><b>Early-stage businesses</b><span>You're selling. We help you position, price and find the right customers.</span></div>
+    <div><b>Growing SMEs</b><span>You're scaling. We connect you to skilled people, partners and structure.</span></div>
+  </div>
+</div></section>
+
+<style>
+.proj-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{font:inherit;font-weight:600;font-size:14px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.card{border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.card .ph{aspect-ratio:16/10;background:linear-gradient(135deg,#5e0f0b,#a32219);display:flex;align-items:center;justify-content:center;color:#fff;font:800 30px/1.05 Poppins,sans-serif;text-align:center;padding:20px}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .ph:has(img){padding:0}
+.card .ph.flyer{aspect-ratio:1;background:#f3e6e3;padding:12px}.card .ph.flyer img{object-fit:contain}
+.card .body{padding:20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.meta{font-size:13px;font-weight:600;color:var(--red)}
+.card h3{font-size:24px}
+.card p{font-size:15px;color:var(--mute);margin:0}
+.pill{align-self:flex-start;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--soft);margin-top:auto}
+.card.big{grid-column:span 2}.card.big .ph{aspect-ratio:auto;height:100%;min-height:240px}
+.card.big{flex-direction:row}.card.big .ph{flex:1.2}.card.big .body{flex:1;justify-content:center}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}.card.big{grid-column:auto;flex-direction:column}.card.big .ph{min-height:200px}}
+</style>
+<section class="band" id="projects"><div class="wrap">
+  <div class="proj-head">
+    <div><h2>Our projects</h2><p class="lede" style="margin-top:10px">Events, cohorts and initiatives we've run for founders since March 2026.</p></div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button data-f="all" aria-pressed="true">All</button><button data-f="event" aria-pressed="false">Events</button><button data-f="programme" aria-pressed="false">Programmes</button><button data-f="initiative" aria-pressed="false">Initiatives</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.fc{background:transparent;color:var(--ink);border-top:1px solid var(--line)}
+.fc-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.fc-top img{width:100%;border-radius:18px;display:block}
+.fc .kicker{color:var(--red);font-weight:600;margin-bottom:10px;display:block}
+.fc-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:28px 0}
+.fc-nums div{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px}
+.fc-nums .wide{grid-column:span 2}.fc-nums b{display:block;font:800 36px/1 Poppins,sans-serif;color:var(--red)}.fc-nums span{font-size:14px;color:var(--mute)}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(78vw,520px);margin:0;scroll-snap-align:start}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+.gal img[src*=flyer]{object-fit:contain;background:#f6efed}
+.gal figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.galnav{display:flex;gap:10px;justify-content:flex-end;margin-top:8px}
+.galnav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--red);background:#fff;color:var(--red);font-size:20px;cursor:pointer}
+.galnav button:hover{background:var(--red);color:#fff}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:56px}
+.who h3{font-size:26px;margin-bottom:14px}
+.people{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.people li{display:flex;flex-direction:column;border-bottom:1px solid var(--line);padding-bottom:10px}
+.people b{font-weight:600}.people span{font-size:14px;color:var(--mute)}
+.partners{display:flex;flex-wrap:wrap;gap:8px}
+.partners span{border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:7px 14px;font-size:14px}
+@media(max-width:860px){.fc-top,.who{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.fc-nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band fc" id="founders-connect"><div class="wrap">
+  <div class="fc-top">
+    <div>
+      <span class="kicker">Flagship event · Saturday 14 November 2026 · Calabar</span>
+      <h2>Founders Connect 2026</h2>
+      <p class="lede" style="margin-top:14px">Building Businesses and Communities for Impact. One Saturday morning at the Women Development Centre (American Corner), Calabar, with shop owners, coders, creatives and changemakers in one room. Full rows, and people standing at the back.</p>
+      <div class="fc-nums">
+        <div class="wide"><b>124+</b><span>Founders in attendance</span></div>
+        <div><b>7</b><span>Speakers and panelists</span></div>
+        <div><b>12</b><span>Partner organisations</span></div>
+        <div><b>6</b><span>Awards presented</span></div>
+        <div><b>4 hrs</b><span>9 AM on the dot to 1 PM</span></div>
+      </div>
+    </div>
+    <img src="fc-keynote.jpg" alt="Patrick M. Ndifon Jnr. delivering the keynote: the world does not need more founders, it needs more builders" loading="lazy">
+  </div>
+
+  <div class="gal" id="gal" tabindex="0" aria-label="Founders Connect 2026 photo gallery"></div>
+  <div class="galnav"><button id="prev" aria-label="Previous photo">&#8592;</button><button id="next" aria-label="Next photo">&#8594;</button></div>
+
+  <div class="who">
+    <div>
+      <h3>On stage</h3>
+      <ul class="people">
+        <li><b>Patrick M. Ndifon Jnr.</b><span>Keynote · Founder and CEO, Hack51 Africa</span></li>
+        <li><b>Mrs. Mfreke Asigbe</b><span>Speaker session, with AWEC</span></li>
+        <li><b>Wisdom Eseh Arong</b><span>Panelist · Founder, Take Lead Africa</span></li>
+        <li><b>Amarachi Obed</b><span>Panelist · Founder, Femmefluence Africa</span></li>
+        <li><b>Dr. Timothy Ndika</b><span>Panelist · Founder, Dr. Tim's Tutorials and Dolph Club</span></li>
+        <li><b>Goodluck Ndoma</b><span>Panelist · Founder, Therapy with Jesus</span></li>
+        <li><b>Gracious Benedict</b><span>Moderator · Gracious Digital Growth Agency</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>With our partners</h3>
+      <div class="partners" id="partners"></div>
+      <p class="lede" style="margin-top:18px">Zenith Bank also joined on the day with a session on SME banking and business financing.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.prog .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px)}
+.sessions{list-style:none;margin:0;padding:0;counter-reset:s}
+.sessions li{counter-increment:s;display:flex;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line);font-weight:500}
+.sessions li::before{content:"Week " counter(s);flex:none;width:68px;font-size:13px;font-weight:600;color:var(--red)}
+.sessions li:last-child::before{content:"Close"}
+@media(max-width:800px){.prog .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band prog" id="programmes"><div class="wrap">
+  <div>
+    <span class="meta">Featured programme</span>
+    <h2 style="margin-top:8px">HECTARE 101</h2>
+    <p class="lede" style="margin-top:14px">Positioning Yourself for Business Success. A free, four-week, cohort-based mentorship for founders who want to stand out, attract the right customers, sell on value and keep buyers coming back. The first cohort ran 4 September to 4 October 2026, and its lessons live on as Hectare Nuggets, a weekly series on our socials.</p>
+    <a class="btn red" href="https://chat.whatsapp.com/D5CUvWJudz62xxd3T7aJOP?s=cl&p=a&ilr=1" style="text-transform:uppercase;letter-spacing:.5px">Get notified about the next cohort</a>
+  </div>
+  <ol class="sessions">
+    <li>Welcome and networking</li>
+    <li>How to position your brand to stand out</li>
+    <li>How to attract and convert the right customers</li>
+    <li>How to sell with value, not just price</li>
+    <li>Growth reflection</li>
+  </ol>
+</div></section>
+
+
+<style>
+.next{background:transparent;color:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.next .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.next p{color:var(--mute);font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--soft);border:1px solid var(--line);color:var(--red);padding:10px 16px;border-radius:12px;font-weight:600}
+@media(max-width:800px){.next .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band next" id="campus-tour"><div class="wrap">
+  <div>
+    <span style="font-weight:600;color:var(--red)">Coming in 2027</span>
+    <h2 style="margin:8px 0 16px">Students in Business Campus Tour</h2>
+    <p>Next year we take the Hive to the campuses, starting in Calabar. Student founders get the tools, funding paths and mentors to build while they study.</p>
+    <a class="btn red" href="mailto:smesgrowthhive@gmail.com?subject=Campus%20Tour%202027%20partnership" style="text-transform:uppercase;letter-spacing:.5px">Be a partner</a>
+  </div>
+  <div class="chips"><span>Business competition</span><span>Innovation challenge</span><span>Grants</span><span>Lectures and masterclasses</span><span>Business incubation</span><span>Mentorship and networking</span></div>
+</div></section>
+
+<style>
+.team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.member{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.member .ic{width:48px;height:48px;border-radius:14px;background:var(--blush);color:var(--red);display:flex;align-items:center;justify-content:center}
+.member .ic svg{width:26px;height:26px}
+.member .rl{display:block;margin-bottom:6px;font-size:13px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--red);line-height:1.35}
+.member b{display:block;font:800 20px/1.2 Poppins,sans-serif}
+.member.lead{grid-column:1/-1;flex-direction:row;align-items:center;gap:22px;background:var(--red);border-color:var(--red);color:#fff}
+.member.lead .ic{background:rgba(255,255,255,.15);color:#fff;width:64px;height:64px;flex:none}.member.lead .ic svg{width:34px;height:34px}
+.member.lead .rl{color:#ffd2cc}.member.lead b{font-size:26px}
+@media(max-width:760px){.team-grid{grid-template-columns:minmax(0,1fr)}.member.lead{grid-column:auto}}
+</style>
+<section class="band" id="team"><div class="wrap">
+  <h2>The team</h2>
+  <div class="team-grid" id="team-grid"></div>
+</div></section>
+
+<style>
+.cta{background:transparent;text-align:center}
+.cta h2{max-width:18ch;margin:0 auto 16px}
+.cta .lede{margin:0 auto 28px}
+.cta .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cta .btn.ghost{color:var(--red)}
+</style>
+<section class="band cta" id="contact"><div class="wrap">
+  <h2>Build with the Hive.</h2>
+  <p class="lede">Join the community, book a one-on-one consult, or partner with us on our next event. Write to us at <strong>smesgrowthhive@gmail.com</strong>.</p>
+  <div class="row">
+    <a class="btn red" href="https://chat.whatsapp.com/D5CUvWJudz62xxd3T7aJOP?s=cl&p=a&ilr=1">Join the Hive on WhatsApp</a>
+    <a class="btn ghost" href="https://calendly.com/smesgrowthhive/1-on-1-business-consult">Book a consult</a>
+    <a class="btn ghost" href="mailto:smesgrowthhive@gmail.com?subject=Partnership">Partner with us</a>
+  </div>
+</div></section>
+
+<style>
+footer{background:transparent;color:var(--mute);border-top:1px solid var(--line);padding:48px max(5vw,16px) 28px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+footer img{height:56px}
+footer h4{color:var(--ink);margin:0 0 10px;font-size:15px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{color:var(--red)}
+.copy{max-width:1240px;margin:32px auto 0;border-top:1px solid var(--line);padding-top:18px;font-size:14px}
+@media(max-width:700px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer><div class="wrap">
+  <div><img src="logo.png" alt="SMEs Growth Hive"><p style="margin-top:14px">Building Businesses for Impact.</p></div>
+  <div><h4>Explore</h4><ul><li><a href="#projects">Projects</a></li><li><a href="#founders-connect">Founders Connect</a></li><li><a href="#programmes">HECTARE 101</a></li><li><a href="#team">Team</a></li></ul></div>
+  <div><h4>Connect</h4><ul>
+    <li>smesgrowthhive@gmail.com</li>
+    <li><a href="https://chat.whatsapp.com/D5CUvWJudz62xxd3T7aJOP?s=cl&p=a&ilr=1">WhatsApp community</a></li>
+    <li><a href="https://www.facebook.com/share/1D35Ebt2ut/">Facebook</a></li>
+    <li><a href="https://www.linkedin.com/company/be-the-change-lead-initiative-btci/">LinkedIn</a></li>
+  </ul></div>
+</div><p class="copy">© <span id="yr">2026</span> SMEs Growth Hive. All rights reserved.</p></footer>
+
+<style>
+/* white and blush alternating sections; white cards on blush, blush chips on white */
+.stats,.what,.fc,.next,.cta{background:#fff}
+.about,#projects,.prog,#team,footer{background:var(--blush)}
+.card,.pillar,.filters button{background:#fff}
+#projects .card .ph.flyer{background:#f6eeec}
+.pill{background:var(--blush)}
+.logo img,footer img{background:transparent;padding:0}
+.btn.ghost{color:var(--red)}.hero .btn.ghost{color:#fff}
+.stat b{color:var(--red)}
+.chips span,.partners span,.fc-nums div{background:var(--blush)}
+</style>
+<script>
+{
+const icons={
+ edu:'<path d="M3 9l9-5 9 5-9 5-9-5z"/><path d="M7 11v5c0 1.5 2.5 3 5 3s5-1.5 5-3v-5"/>',
+ men:'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4l2 2 3-3"/>',
+ inc:'<path d="M12 21c-4 0-7-3-7-7 0-5 7-11 7-11s7 6 7 11c0 4-3 7-7 7z"/><path d="M12 21v-6"/>',
+ com:'<circle cx="7" cy="8" r="2.5"/><circle cx="17" cy="8" r="2.5"/><circle cx="12" cy="16" r="2.5"/><path d="M9 9.5l2 4.5M15 9.5l-2 4.5"/>',
+ ski:'<path d="M14 6l4 4-9 9H5v-4l9-9z"/><path d="M12 8l4 4"/>'};
+const pillars=[
+ ['edu','Business education','Practical sessions on branding, sales, pricing and launch.'],
+ ['men','Mentorship','Cohort and one-on-one guidance from people who have built.'],
+ ['inc','Incubation','Structure and support to take an idea to a working business.'],
+ ['com','Community','A network of founders who show up for each other.'],
+ ['ski','Access to skilled people','Designers, developers and creatives to help you execute.']];
+document.getElementById('pillars').innerHTML=pillars.map(([i,t,d])=>`<div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[i]}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const projects=[
+ {t:'Founders Connect 2026',m:'14 Nov 2026 · Calabar',c:'event',big:1,img:'fc-room-1.jpg',d:'Our flagship gathering: 124+ founders, a keynote, a founders panel, open mic, the Founders\' Wall and awards, with 12 partner organisations.',href:'#founders-connect'},
+ {t:'HECTARE 101',m:'4 Sept to 4 Oct 2026 · Free 4-week mentorship',c:'programme',img:'hectare-101.jpg',fit:1,d:'Positioning Yourself for Business Success: standing out, attracting and converting the right customers, selling with value, turning one-time buyers into repeat customers, and the common mistakes that stall growth.',href:'#programmes'},
+ {t:'Bridging the Gap',m:'Sat 5 Dec 2026 · Live on Google Meet',c:'event',up:1,img:'bridging-the-gap.jpg',fit:1,d:'A live webinar hosted by Chioma Emmanuel on closing the gap between you and your target customers: knowing who your customer really is, showing up where they already are, and turning attention into paying customers. Free for community members, ₦1,000 for non-members.',href:'https://chat.whatsapp.com/D5CUvWJudz62xxd3T7aJOP?s=cl&p=a&ilr=1',cta:'Join the community to attend free →'},
+ {t:'Hectare Nuggets',m:'Weekly · Socials',c:'initiative',img:'hectare-nuggets-flyer.jpg',fit:1,d:'Bite-sized weekly lessons from the HECTARE 101 mentorship, shared with the whole community. From Week 2: invest in good visuals, because customers see you long before they trust you.',href:'https://www.facebook.com/share/1D35Ebt2ut/',cta:'Follow for weekly nuggets →'},
+ {t:'Just Before You Launch',m:'Sat 18 Jul 2026 · 8 PM · Telegram',c:'event',img:'just-before-you-launch.jpg',fit:1,d:'What every business owner must get right before launch. Hosted by Chioma Emmanuel with Oladotun Christopher (sales and marketing strategist) and Dorcas Nwaeke (branding strategist).'},
+ {t:'Doings O\'clock',m:'Sat 25 Jul 2026 · 9 PM · Telegram',c:'event',img:'doings-oclock.jpg',fit:1,d:'Doing is what changes everything. A live session with Chioma Emmanuel on moving from plans to action.'},
+ {t:'SMEs Content Shoot',m:'SMEs Media · Packages from ₦2,000 to ₦50,000',c:'initiative',img:'content-shoot.jpg',fit:1,d:'Capture your product. Professional photos, videos and business stories that make customers stop scrolling and start buying. The first booking round closed 28 November; email us to get on the next one.',href:'mailto:smesgrowthhive@gmail.com?subject=SMEs%20Content%20Shoot',cta:'Ask about the next round →'},
+ {t:'Let\'s Talk Business Open Mic Picnic',m:'Sat 14 Mar 2026 · 12 PM',c:'event',img:'lets-talk-business-picnic.jpg',fit:1,d:'Business talks, Q&A, networking and an exhibit, hosted by Chioma Emmanuel. The picnic where it all began: SMEs Growth Hive was born right after it.'}];
+const grid=document.getElementById('grid');
+const render=f=>{grid.innerHTML=projects.filter(p=>f==='all'||p.c===f).map(p=>`<article class="card${p.big&&f==='all'?' big':''}"><div class="ph${p.fit?' flyer':''}">${p.img?`<img src="${p.img}" alt="${p.t} flyer" loading="lazy">`:p.t}</div><div class="body"><span class="meta">${p.m}</span><h3>${p.t}</h3><p>${p.d}</p>${p.href?`<a href="${p.href}" style="font-weight:600;color:var(--red);margin-top:6px">${p.cta||'Read more →'}</a>`:''}<span class="pill"${p.up?' style="background:var(--red);color:#fff"':''}>${p.up?'Upcoming':p.c[0].toUpperCase()+p.c.slice(1)}</span></div></article>`).join('')};
+render('all');
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));render(b.dataset.f)}));
+
+const gallery=[
+ ['fc-flyer.jpg','The 2026 lineup: keynote, speaker, convener and four panelists'],
+ ['fc-room-1.jpg','The opening: "A community of builders."'],
+ ['fc-speaker.jpg','Mrs. Mfreke Asigbe on finding your why'],
+ ['fc-audience.jpg','Founders from business, tech, social impact and creative fields'],
+ ['fc-awards.jpg','Impact Awards and Awards of Recognition'],
+ ['fc-room-4.jpg','The keynote: build for impact'],
+ ['fc-room-2.jpg','Every seat taken'],
+ ['fc-room-3.jpg','Full rows at the American Corner, Calabar'],
+ ['fc-founders-wall.jpg','The Founders\' Wall, honouring local founders']];
+const gal=document.getElementById('gal');
+gal.innerHTML=gallery.map(([s,c])=>`<figure><img src="${s}" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+const step=d=>gal.scrollBy({left:d*(gal.firstElementChild.offsetWidth+14),behavior:'smooth'});
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+document.getElementById('partners').innerHTML=['GUIDA (Official Hydration Partner)','SMM Sidekick','Take Lead Africa','Femmefluence Africa','Dr. Tim\'s Tutorial','Positive Minds Academy','Women with Purpose Community','Cypress Global Health','ROFEM','African Women Entrepreneurship Cooperative','Community Champions','Gilead Advisory'].map(p=>`<span>${p}</span>`).join('');
+
+const ti={
+ lead:'<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>',
+ prog:'<path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 7h6M9 11h5"/>',
+ ops:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>',
+ part:'<path d="M3 12l4-4 4 3 3-3 7 6"/><path d="M7 14l3 3 2-2 2 2 4-4"/>'};
+const team=[['Chioma Emmanuel','Founder and Executive Lead','lead',1],['Elizabeth Odo Bassey','Director of Programmes','prog'],['Omoogun Ujeobani','Operations and Administration Lead','ops'],['Emmanuel Chinedu','Partnerships and Business Development Lead','part']];
+document.getElementById('team-grid').innerHTML=team.map(([n,r,i,l])=>`<div class="member${l?' lead':''}"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ti[i]}</svg></div><div><span class="rl">${r}</span><b>${n}</b></div></div>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
